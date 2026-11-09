@@ -72,11 +72,11 @@ A selection of suitable media can be found in the [Appendix](#appendix)
 
 ### From plate to cryostock
 
-1) Before picking the colony, document it in text and picture. Pick single colonies with a sterile toothpick and put them in 0.5 mL of sterile saline in 1.5 mL tube.
+1) Before picking the colony, document it in text and picture. Pick single colonies with a sterile toothpick and put them in 0.5 mL of sterile saline in 1.5 mL tube. 
 2) If colony is solid, crush colony with a sterile micropestle.
 3) Perform a dilution streak on a 60 mm agar plate using a 10 µL sterile loop. The plate should contain the medium the strain has initially grown on, with antibiotics, with [TES](../cultivation_media/trace-element-solution-260720.md) replacing [soil extract](../cultivation_media/soil-extract-260721.md).
 4) Incubate at 28 °C until colonies appear, for ~ two weeks. Plates should be checked daily. [2]
-5) Pick a single colony, crush it if necessary (described in step 2), and inoculate a 50 mL flask containing 15 mL of liquid medium (containing the medium the strain has initially grown on, with [TES](../cultivation_media/trace-element-solution-260720.md) replacing [soil extract](../cultivation_media/soil-extract-260721.md)). Omit antibiotics.
+5) Pick a single colony, crush it if necessary (described in step 2), and inoculate a 50 mL flask containing 15 mL of liquid medium (containing the medium the strain has initially grown on, with [TES](../cultivation_media/trace-element-solution-260720.md) replacing [soil extract](../cultivation_media/soil-extract-260721.md)). Omit antibiotics. Also inspect the inoculum by light microscopy (1000x magnification, oil immersion) and note morphology and cell density.
 6) Cultivate at 200 RPM at 28 °C for three days.
 7) After three days, store 1.5 mL aliquots of the culture at 25% glycerol. Also prepare an aliquot for [16S colony PCR](../molecular_biology/16S-colony-pcr-260722.md).
 8) Continue with [post-processing](#post-processing)
