@@ -1,4 +1,4 @@
-Media preparation
+Tutorial: Declaring intention to sample
 =======
 
 | Version | Date       | Changes | Changed by | 
