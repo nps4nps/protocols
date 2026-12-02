@@ -80,7 +80,7 @@ Here, a link needs to be provided that is referring to the entry ID (e.g. `90727
 Describes the ecosystem, biome or environment of the sample location, using the [ENVO ontology](https://www.ebi.ac.uk/ols4/ontologies/envo).
 It represents the location the sample was drawn from, e.g. a soil sample from an [alpine tundra biome](http://purl.obolibrary.org/obo/ENVO_01001505).
 
-### Field `The sample material` `is an instance of`
+### Field `The sample material` `is an instance of` (repeatable)
 
 **Data type: dropdown populated from ontology** 
 
@@ -91,7 +91,9 @@ For environmental material, this could be e.g. [red soil](http://purl.obolibrary
 
 For tissue material, this could be e.g. [plant](http://purl.obolibrary.org/obo/BTO_0001481).
 
-The exact sample (which taxon of plant or type of soil) can be described in the follow-up nanopublication [**Declaring the collection of a sample**](https://w3id.org/np/RAgCh57tYtg-fTQeVwGwRGETodFYIjaY9KuXGRcSM1NPw/templateKind))
+The exact sample (which taxon of plant or type of soil) can be described in the follow-up nanopublication [**Declaring the collection of a sample**](https://w3id.org/np/RAgCh57tYtg-fTQeVwGwRGETodFYIjaY9KuXGRcSM1NPw/templateKind).
+
+This is a repeatable statement - multiple sample materials can be described this way (e.g. plant material AND soil material).
 
 
 ## Outcomes
