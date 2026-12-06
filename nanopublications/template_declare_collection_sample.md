@@ -39,9 +39,6 @@ Logically, it follows the [**Declaring intention to sample**](https://w3id.org/n
 > Fields are always referred to by their predicate/property (including the subject, if necessary for disambiguation). Fields that do not require input are not described in detail.
 
 
-> [!NOTE] 
-> Written for [**this template version**](https://w3id.org/np/RAgCh57tYtg-fTQeVwGwRGETodFYIjaY9KuXGRcSM1NPw/templateKind).
-
 
 ### Field `has timepoint in XSD DateTime format`
 
@@ -57,7 +54,7 @@ For instance, sampling on 29 September 2026 at 12:00:00 would be represented as 
 
 Refers to an optional sampling permit.
 
-### Field `has sampling purpose`
+### Field `has sampling purpose` (repeatable)
 
 **Data type: dropdown populated from ontology** 
 

@@ -39,9 +39,6 @@ describing, *e.g.*, natural product drug discovery.
 > Fields are always referred to by their predicate/property (including the subject, if necessary for disambiguation). Fields that do not require input are not described in detail.
 
 
-> [!NOTE] 
-> Written for [**this template version**](https://w3id.org/np/RAX1sVMU6z8BS41dsoXFktK6K5Vw0QgZ4vmAEWANhFiqs/templateKind).
-
 ### Field `has sampling purpose`
 
 **Data type: dropdown populated from ontology** 

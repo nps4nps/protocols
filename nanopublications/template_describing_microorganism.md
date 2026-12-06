@@ -27,7 +27,8 @@ Logically, it follows the [**Declaring the collection of a sample**](https://w3i
 
 ### Consecutive nanopublications
 
-- TBA
+- [**Describing a known natural product for an organism**](https://w3id.org/np/RAIarH93VmLikE1JU6Esg5z2E80ClLsq5-7d4xt3KEYSQ/templateKind)
+
 
 ### Filled-in examples
 
@@ -37,10 +38,6 @@ Logically, it follows the [**Declaring the collection of a sample**](https://w3i
 
 > [!IMPORTANT] 
 > Fields are always referred to by their predicate/property (including the subject, if necessary for disambiguation). Fields that do not require input are not described in detail.
-
-
-> [!NOTE] 
-> Written for [**this template version**](https://w3id.org/np/RAyqTyJN6BBXFVOArX3TyxHKjMXXLQ5UKTfFUEfUbfd-M/templateKind).
 
 ### Field `belongs to taxon`
 
