@@ -97,7 +97,7 @@ For instance, the [16S rRNA sequence](https://www.ncbi.nlm.nih.gov/nuccore/MT375
 Specifies the [ORCID](https://orcid.org/) of the contact person responsible for the microbial isolate. This should be the principal investigator/group leader.
 
 
-### Field `was isolated from` (optional)
+### Field `isolated from sample described in nanopublication` (optional)
 
 **Data type: existing sample nanopublication from dropdown** 
 

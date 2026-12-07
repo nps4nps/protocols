@@ -74,7 +74,7 @@ Specifies the [ORCID](https://orcid.org/) of the contact person responsible for 
 Refers to an optional sampling permit.
 
 
-### Field `relates to` (optional)
+### Field `refers to nanopublication` (optional)
 
 **Data type: existing nanopublication from dropdown** 
 

@@ -1,4 +1,4 @@
-Tutorial: Describing a known natural product for an organism
+Tutorial: Dereplicating a natural product
 =======
 
 | Version | Date       | Changes | Changed by | 
@@ -19,14 +19,15 @@ Tutorial: Describing a known natural product for an organism
 
 This tutorial describes the nanopublication template:
 
-[**Describing a known natural product for an organism**](https://w3id.org/np/RAIarH93VmLikE1JU6Esg5z2E80ClLsq5-7d4xt3KEYSQ/templateKind)
+[**Dereplicating a natural product**](https://w3id.org/np/RAIarH93VmLikE1JU6Esg5z2E80ClLsq5-7d4xt3KEYSQ/templateKind)
 
-It describes (dereplicates) a single known natural product for an organism.
+It describes (dereplicates) a natural product found in a specific source.
 
-Logically, this template can follow up on two distinct templates:
+Logically, this template can follow up on three distinct templates:
 
-- [**Declaring the collection of a sample**](https://w3id.org/np/RAgCh57tYtg-fTQeVwGwRGETodFYIjaY9KuXGRcSM1NPw/templateKind), when a known natural product was described for a sampled (macro)organism
-- [**Describing a microorganism**](https://w3id.org/np/RAyqTyJN6BBXFVOArX3TyxHKjMXXLQ5UKTfFUEfUbfd-M/templateKind), when a known natural product was described for an isolated microorganism
+- [**Declaring the collection of a sample**](https://w3id.org/np/RAgCh57tYtg-fTQeVwGwRGETodFYIjaY9KuXGRcSM1NPw/templateKind), when a known natural product was described for a sampled (macro)organism without extract preparation
+- [**Describing a microorganism**](https://w3id.org/np/RAyqTyJN6BBXFVOArX3TyxHKjMXXLQ5UKTfFUEfUbfd-M/templateKind), when a known natural product was described for an isolated microorganism without extract preparation
+- [**Describing an extract**](https://w3id.org/np/RAgnAJHYmF1Bdpoz_MaOs94cRf_-vgFrcRZUQfETs5Jtk/templateKind), when the natural product was found in an extract (e.g. from an organism)
 
 ### Consecutive nanopublications
 
@@ -91,21 +92,30 @@ Specifies annotation [confidence levels 0-3](https://doi.org/10.3390/metabo80200
 - [Level 2: Probable structure](https://w3id.org/spaces/biodiversity/r/ontology/annotationLevel2CAWG)
 - [Level 3: Possible structure or class](https://w3id.org/spaces/biodiversity/r/ontology/annotationLevel3CAWG)
 
-### Section `This molecule` `is produced by` `an organism`
+### Section `This molecule` `derives from` `a source`
 
-Allows to specify the nanopublication used to describe the organism.
+Allows to specify the nanopublication used to describe the source the natural product was dereplicated from.
 
-#### Field `The organism` `belongs to taxon`
+#### Field `The source` `belongs to taxon` (optional)
 
 **Data type: dropdown populated from ontology**
 
 Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
 
-#### Field `The organism` `was described in`
+#### Field `The source` `is an instance of` (optional)
+
+**Data type: dropdown populated from ontology**
+
+Describes the type of the source from which the natural product was dereplicated.
+
+For instance, this allows to specify a [microbial community](http://purl.obolibrary.org/obo/NCIT_C68564) if the producing microbe is not determined.
+
+#### Field `The source` `refers to nanopublication`
 
 **Data type: existing sample nanopublication from dropdown** 
 
 Allows to refer to [**Declaring the collection of a sample**](https://w3id.org/np/RAgCh57tYtg-fTQeVwGwRGETodFYIjaY9KuXGRcSM1NPw/templateKind), when a known natural product was described for a sampled (macro)organism, OR [**Describing a microorganism**](https://w3id.org/np/RAyqTyJN6BBXFVOArX3TyxHKjMXXLQ5UKTfFUEfUbfd-M/templateKind), when a known natural product was described for an isolated microorganism.
+
 
 ### Field `This assertion` `has the free-text comment` (optional)
 
