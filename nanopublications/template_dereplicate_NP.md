@@ -49,7 +49,7 @@ Logically, this template can follow up on three distinct templates:
 
 **Data type: dropdown populated from ontology**
 
-Declares the dereplicated compound using [Wikidata](https://www.wikidata.org) or the [CheBI ontology](https://www.ebi.ac.uk/ols4/ontologies/chebi).
+Declares the dereplicated compound using [Wikidata](https://www.wikidata.org).
 
 This allows to specify a compound within its hierarchical relationship. 
 For annotations of lower confidence (CAWG level 3) it also allows to define compound classes, such as an [acyclic desferrioxamine](https://www.ebi.ac.uk/chebi/CHEBI:50454) if characteristic fragmentation is observed but the exact structure has not been determined.
