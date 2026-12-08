@@ -43,7 +43,7 @@ Logically, it follows the [**Declaring the collection of a sample**](https://w3i
 
 **Data type: dropdown populated from ontology**
 
-Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
+Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [Wikidata](https://www.wikidata.org) and  [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
 
 ### Field `is labeled with strain identifier` (optional, repeatable)
 

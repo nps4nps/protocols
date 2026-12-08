@@ -49,7 +49,7 @@ Logically, this template can follow up on three distinct templates:
 
 **Data type: dropdown populated from ontology**
 
-Declares the dereplicated compound using the [CheBI ontology](https://www.ebi.ac.uk/ols4/ontologies/chebi).
+Declares the dereplicated compound using [Wikidata](https://www.wikidata.org) or the [CheBI ontology](https://www.ebi.ac.uk/ols4/ontologies/chebi).
 
 This allows to specify a compound within its hierarchical relationship. 
 For annotations of lower confidence (CAWG level 3) it also allows to define compound classes, such as an [acyclic desferrioxamine](https://www.ebi.ac.uk/chebi/CHEBI:50454) if characteristic fragmentation is observed but the exact structure has not been determined.
@@ -100,7 +100,7 @@ Allows to specify the nanopublication used to describe the source the natural pr
 
 **Data type: dropdown populated from ontology**
 
-Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
+Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [Wikidata](https://www.wikidata.org) and  [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
 
 #### Field `The source` `is an instance of` (optional)
 

@@ -118,7 +118,7 @@ The value needs to be formatted as, e.g. `0.5 [mS]` (the square brackets with 'm
 
 **Data type: dropdown populated from ontology**
 
-Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
+Describes the taxon the sample material belongs to (most applicable for tissue material, such as plant material). Uses [Wikidata](https://www.wikidata.org) and [ChecklistBank](https://www.checklistbank.org/) to look up taxa.
 
 For instance, this would allow to describe sampling the deep sea sponge genus [Geodia](https://www.checklistbank.org/dataset/316045/taxon/128779), even if the exact species has not been assigned yet.
 
